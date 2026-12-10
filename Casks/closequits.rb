@@ -1,6 +1,6 @@
 cask "closequits" do
-  version "1.0.1"
-  sha256 "4d47a7e9b76d44e5138eb980d784e01b3c8b670f80fe24e5f6e0961811423479"
+  version "1.0.2"
+  sha256 "a98669e3765b6b2232dbb5157b068a99c40acca493ba8b9c153f0adcf0b19847"
 
   url "https://github.com/swpknl/CloseQuits/releases/download/v#{version}/CloseQuits-#{version}.zip"
   name "CloseQuits"
